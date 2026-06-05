@@ -1,0 +1,7 @@
+package coordinator;
+
+service WorkerService {
+    rpc Heartbeat(HeartbeatRequest) returns (HeartbeatResponse) {}
+    rpc Map(MapRequest) returns (MapResponse) {}
+    rpc Reduce(ReduceRequest) returns (ReduceResponse) {}
+}
