@@ -1,1 +1,0 @@
-# go-mapreduce-grpc
